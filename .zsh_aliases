@@ -1,0 +1,51 @@
+#ls aliases
+alias ls='lsd'
+alias l='ls -l'
+alias lsa='ls -a'
+alias lla='ls -la'
+alias lt='ls --tree'
+alias ll='ls -la'
+alias lf='ls -alF'
+alias la='ls -A'
+alias lt='ls --tree'
+alias lu='du -sh * | sort -h'
+alias lc='find . -type f | wc -l'
+alias ld='ls -d */'
+
+
+#Utils
+alias ..='cd ../'
+alias ...='cd ../../'
+alias ....='cd ../../../'
+alias .....='cd ../../../../'
+alias ......='cd ../../../../../'
+alias .......='cd ../../../../../../'
+
+alias cls='clear'
+alias ur='chmod u+x'
+alias kimage='kitten icat'
+alias os_version='cat /etc/os-release'
+alias rz='source ~/.zshrc'
+alias ua='sudo pacman -Syu'
+alias al="echo ------------Your curent aliases are:------------¡;alias"  
+
+#cd Aliases
+alias dwaybar='cd ~/.config/waybar'
+alias leetcode='cd ~/Documents/pers_projects/LeetCodeProblems'
+alias prog='cd ~/Documents/programming'
+alias rec='cd ~/Documents/programming/githubShit/recreational'
+alias proj='cd ~/Documents/programming/projects'
+alias Ctest='cd ~/Documents/programming/tests/C/'
+alias wpp='cd ~/Pictures/wallpapers/'
+
+#Editing aliases
+alias erc='nvim ~/.zshrc'
+alias evim='nvim ~/.vimrc'
+alias eza='nvim ~/.zsh_aliases'
+alias ezf='nvim ~/.zsh_functions'
+alias ezc='nvim ~/.zsh_colors'
+alias ewr='nvim ~/.config/hypr/windowrule.conf'
+
+
+# Fun
+alias ff='fastfetch'

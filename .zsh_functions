@@ -1,0 +1,46 @@
+
+cc () {
+  if [ -z "$1" ]; then
+    echo "Usage: cc <filename.c>"
+    return 1
+  fi
+
+  gcc "$1" -o "${1%.*}" -lm
+}
+
+find_file_name() {
+  if [ -z "$1" ]; then 
+    echo "Usage find_file_name <filename>"
+    return 1
+  fi
+  find . -type f -name "$1"
+}
+
+gwif() {
+  if [ -z "$1" ]; then 
+    echo "Too few arguments, Usage grep_word_in_folder <pattern>"
+  fi
+  grep -rnw '.' -e $1
+}
+
+csdl() {
+  
+  if [ -z "$1" ]; then 
+    echo "Usage find_file_name <filename>"
+    return 1
+  fi
+
+  gcc "$1" -o "${1%.*}" $(pkg-config --cflags --libs sdl2) -lm
+}
+
+auto_alias() {
+  ~/Documents/pers_projects/recreational/shell/create_auto_alias.sh
+}
+
+fczh() {
+  cd ~
+  mv .zsh_history .zsh_history_bad
+  strings .zsh_history_bad > .zsh_history
+  fc -R .zsh_history
+  rm ~/.zsh_history_bad
+}
